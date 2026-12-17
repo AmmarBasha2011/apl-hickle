@@ -1,0 +1,20 @@
+{
+  "name": "hickle",
+  "package": "hickle",
+  "version": "1.0.0",
+  "title": "مكتبة hickle للغة APL",
+  "description": "مكتبة hickle للغة APL. كلمات عربية للغة APL تلف حزمة hickle.",
+  "entry": "hickle_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hickle"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hickle"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hickle"
+}
